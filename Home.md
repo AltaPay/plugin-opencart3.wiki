@@ -131,6 +131,7 @@ To synchronize the terminals with the gateway, click on the **Sync terminals** b
 ![synchronize_payment_methods](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/synchronize_payment_methods.png)
 
 
+
 # Reconcile Orders
 In order to reconcile payments please follow the steps below:
 
@@ -141,6 +142,12 @@ In order to reconcile payments please follow the steps below:
 5. Copy the **Reconciliation Identifier** from the **Payment Information** section.
 
 ![opencart_order_view](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/opencart_order_view.jpg)
+
+Or export the reconciliation data to CSV using the `Export Reconciliation Data` button on the Orders page.
+
+![opencart_export_reconciliation_data](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/opencart_export_reconciliation_data.jpg)
+
+![opencart_reconciliation_data](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/opencart_reconciliation_data.png)
 
 6. Navigate to AltaPay Gateway dashboard.
 7. Click on **FUNDING FILES** under **FINANCES** menu.
