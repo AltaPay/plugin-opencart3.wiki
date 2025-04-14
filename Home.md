@@ -20,8 +20,9 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 [Installation](#installation)
 
 [Configuration](#configuration)
+* [Configure fraud detection](#configure-fraud-detection)
 
-[Synchronize payment methods](#synchronize-payment-methods)
+* [Synchronize payment methods](#synchronize-payment-methods)
 
 [Reconcile Orders](#reconcile-orders)
 
@@ -36,6 +37,8 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 We highly recommend gathering all the below information before starting the installation:
 
 - AltaPay credentials for the payment gateway, terminals and custom gateway (i.e. yourShopName.altapaysecure.com). These will be provided by AltaPay.
+
+> **Note:** If the API user credentials have not yet been created, refer to the [Creating a New API User](#creating-a-new-api-user) section for step-by-step instructions.
 
 
 # Installation
@@ -98,6 +101,11 @@ The standard configuration connects the plugin with the test gateway. Take the f
   </tr>
   <tr>
   <tr>
+    <td><strong>Secret</strong></td>
+    <td>Add the payment method secret as defined in the AltaPay payment gateway to enable checksum validation. To disable checksum validation leave it empty.</td>
+  </tr>
+  <tr>
+  <tr>
     <td><strong>Custom Message</strong></td>
     <td>In this optional field, you can add custom message for the customers. e.g. guidelines from Danish Forbrugerombudsmanden.</td>
   </tr>
@@ -129,7 +137,12 @@ The standard configuration connects the plugin with the test gateway. Take the f
 This will populate all the available terminals for the current API user.
 If you face any issue click on **Refresh connection** button, this will fetch the terminals again and populate the list.
 
-## Synchronize payment methods
+### Configure fraud detection
+
+If you wish to enable fraud detection service and release/refund if fraud is detected then refer to the below screenshot.
+![fraud_detection_service.png](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/opencart_fraud_detection_service.png)
+
+### Synchronize payment methods
 
 To synchronize the terminals with the gateway, click on the **Sync terminals** button. This will fetch the latest terminals from the gateway and will automatically configure based on the store country.
 
@@ -164,6 +177,27 @@ Or export the reconciliation data to CSV using the `Export Reconciliation Data` 
 
 ![funding_list_csv](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/funding_list_csv.png)
 
+
+## Creating a New API User
+
+To create a new API user in your AltaPay account, please follow these steps:
+
+- Log in to your AltaPay account.
+- From the left menu, navigate to **Settings** > **API Keys**.
+
+    ![api_keys](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/api_keys.png)
+    
+- Click on the **Create New API Key** button from top right corner.
+- Fill in the required fields:
+    - **Your current password**  
+    - **Username**  
+    - **Password**  
+    - **Assign Shops**
+    
+    ![create_api_key](https://github.com/AltaPay/plugin-opencart3/blob/main/docs/create_api_key.png)
+- After entering the details, click **Create**.
+
+The new credentials can now be used as the Gateway username and Gateway password in the plugin configurations.
 
 # Supported versions
 
